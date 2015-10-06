@@ -20,3 +20,9 @@ If func is a function, then:
 else
    calls the func property of the wrapped object with the wrapped object as the context, and args as the arguments
 If val is true-ish, returns the return value from the previous function, else returns the TapWrap instance.
+
+Example:
+     var myObj=TapWrap(Object.create(null))
+     .set("Foo","bar").set({lorem:"ipsum"})
+     .tap(function(){console.log(this)})
+     .val()
