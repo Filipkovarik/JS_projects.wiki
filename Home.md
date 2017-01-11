@@ -1,3 +1,4 @@
 #Welcome to the JS_projects wiki!
 
-Here, I will briefly document my JavaScript projects.
+This is a wiki for my JS_projects repository.
+Here you can see brief summaries of the projects I've actually cared to document.
